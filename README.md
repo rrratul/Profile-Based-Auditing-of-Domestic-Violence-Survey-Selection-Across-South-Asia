@@ -23,7 +23,8 @@ Table 10 reports held-out scores. India accounted for about 91% of the pooled sa
 
 - [Study protocol and data dictionary](STUDY.md) describes the outcome, population, profiles and evaluation.
 - [Country summary CSV](docs/data/countries.csv) contains published aggregates from Tables 1, 3, 13 and 14.
-- [Original analysis repository and notebook](https://github.com/maomullick/Audit-DomVio-SurveyData-SouthAsia) is the implementation cited in the paper. Access to participant-level DHS recodes is managed by [The DHS Program](https://dhsprogram.com/data/).
+- [Analysis notebook](audit_domvio_surveydata_southasia.ipynb) is at the repository root. The current upload contains only a line break. For the analysis methods and reported results, see the [paper and appendix](docs/assets/paper.pdf).
+- The paper cites the [original analysis repository](https://github.com/maomullick/Audit-DomVio-SurveyData-SouthAsia). Access to participant-level DHS recodes is managed by [The DHS Program](https://dhsprogram.com/data/).
 - [NSysS 2026 poster](docs/assets/poster.pdf) by Rezaur Rahman Ratul and Mohammad Abu Obaida Mullick.
 
 [![Research poster preview](docs/assets/poster-preview.jpg)](docs/assets/poster.pdf)

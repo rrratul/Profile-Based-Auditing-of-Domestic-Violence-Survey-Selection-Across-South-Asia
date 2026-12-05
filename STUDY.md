@@ -27,4 +27,8 @@ Each row of [countries.csv](docs/data/countries.csv) describes one country. Valu
 | design_auc, local_auc | ROC-AUC of the local design baseline and within-country fitted model | Table 13 |
 | transfer_auc | ROC-AUC in the held-out country | Table 14 |
 
-The website rounds percentages to one decimal. The CSV preserves the percentages as printed in Table 1. For participant-level replication, obtain authorized DHS access and consult the [authors’ analysis notebook](https://github.com/maomullick/Audit-DomVio-SurveyData-SouthAsia).
+The website rounds percentages to one decimal. The CSV preserves the percentages as printed in Table 1.
+
+## Reproducing the results
+
+The country comparison on the project website can be rebuilt from the aggregate CSV using the [README instructions](README.md#build-and-preview). Repeating the participant-level analysis requires authorized access to the five DHS surveys. The [notebook in this repository](audit_domvio_surveydata_southasia.ipynb) currently contains only a line break. Appendices F, H and J of the [paper](docs/assets/paper.pdf) document profile construction, model evaluation and cross-country comparisons.

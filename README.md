@@ -37,7 +37,7 @@ python3 scripts/build.py
 python3 -m http.server 3000 --directory docs
 ```
 
-Open the local server on port 3000. The builder combines the country CSV, citation and HTML template into the static page. Edit the layout in `scripts/page.html` and styles in `docs/assets/site.css`. After changing the template or data, regenerate and commit `docs/index.html`. GitHub Pages serves `/docs` on `main`.
+Open the local server on port 3000. The builder combines the country CSV, citation and HTML template into the static page. Edit the layout in `scripts/page.html` and styles in `docs/assets/site.css`. After changing the template or data, regenerate and commit `docs/index.html`. On each push to `main`, GitHub Actions builds the page and deploys the contents of `docs/` to GitHub Pages.
 
 ## Citation
 

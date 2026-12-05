@@ -29,16 +29,13 @@ Table 10 reports held-out scores. India accounted for about 91% of the pooled sa
 
 [![Research poster preview](docs/assets/poster-preview.jpg)](docs/assets/poster.pdf)
 
-## Build and preview
+## Edit and preview the website
 
-From the repository root, using Python 3:
+Open [docs/index.html](docs/index.html) from a local checkout in your browser. Edit that file for page content and [site.css](docs/assets/site.css) for styling. The chart switches measures using HTML radio buttons and CSS.
 
-```sh
-python3 scripts/build.py
-python3 -m http.server 3000 --directory docs
-```
+When revising a reported result, update the displayed value in the HTML and the corresponding value in the [country CSV](docs/data/countries.csv). Keep the citation in the page consistent with the [BibTeX download](docs/citation.bib).
 
-Open the local server on port 3000. The builder combines the country CSV, citation and HTML template into the static page. Edit the layout in `scripts/page.html` and styles in `docs/assets/site.css`. After changing the template or data, regenerate and commit `docs/index.html`. On each push to `main`, GitHub Actions builds the page and deploys the contents of `docs/` to GitHub Pages.
+The GitHub Pages workflow uploads the contents of `docs/` directly. For branch-based publishing, select **Deploy from a branch**, **main**, and **/docs** in the repository’s Pages settings.
 
 ## Citation
 

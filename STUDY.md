@@ -31,4 +31,4 @@ The website rounds percentages to one decimal. The CSV preserves the percentages
 
 ## Reproducing the results
 
-The country comparison on the project website can be rebuilt from the aggregate CSV using the [README instructions](README.md#build-and-preview). Repeating the participant-level analysis requires authorized access to the five DHS surveys. The [notebook in this repository](audit_domvio_surveydata_southasia.ipynb) currently contains only a line break. Appendices F, H and J of the [paper](docs/assets/paper.pdf) document profile construction, model evaluation and cross-country comparisons.
+The static website displays the country comparisons reported in the [aggregate CSV](docs/data/countries.csv). See the [README](README.md#edit-and-preview-the-website) to preview the page locally. Repeating the participant-level analysis requires authorized access to the five DHS surveys. The [notebook in this repository](audit_domvio_surveydata_southasia.ipynb) currently contains only a line break. Appendices F, H and J of the [paper](docs/assets/paper.pdf) document profile construction, model evaluation and cross-country comparisons.

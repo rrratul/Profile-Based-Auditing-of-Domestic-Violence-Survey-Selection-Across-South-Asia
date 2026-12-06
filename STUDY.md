@@ -27,7 +27,7 @@ Each row of [countries.csv](docs/data/countries.csv) describes one country. Valu
 | design_auc, local_auc | ROC-AUC of the local design baseline and within-country fitted model | Table 13 |
 | transfer_auc | ROC-AUC in the held-out country | Table 14 |
 
-The website rounds percentages to one decimal. The CSV preserves the percentages as printed in Table 1.
+The CSV preserves the percentages as printed in [Table 1 of the HTML paper](docs/index.html#table-1).
 
 ## Reproducing the results
 

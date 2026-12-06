@@ -3,7 +3,7 @@
 **Mohammad Abu Obaida Mullick\*, Rezaur Rahman Ratul\*, Mymuna Nourin, and Md. Motaharul Islam**
 United International University, Dhaka, Bangladesh. \*Equal contribution.
 
-[Read the paper in HTML](https://rrratul.github.io/Profile-Based-Auditing-of-Domestic-Violence-Survey-Selection-Across-South-Asia/) · [Paper on OpenReview](https://openreview.net/forum?id=nkB0jIzhvx) · [Paper PDF](docs/assets/paper.pdf) · [Research poster](docs/assets/poster.pdf) · [BibTeX](docs/citation.bib)
+[Read the paper in HTML](https://rrratul.github.io/Profile-Based-Auditing-of-Domestic-Violence-Survey-Selection-Across-South-Asia/) · [arXiv PDF](https://arxiv.org/pdf/2611.15106) · [Paper on OpenReview](https://openreview.net/forum?id=nkB0jIzhvx) · [Paper PDF](docs/assets/paper.pdf) · [Research poster](docs/assets/poster.pdf) · [BibTeX](docs/citation.bib)
 
 Accepted at the NeurIPS 2026 [AI4Science](https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/AI4Science/Authors) and [NewInML](https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/NewInML/Authors) workshops.
 
@@ -31,7 +31,7 @@ Table 10 reports held-out scores. India accounted for about 91% of the pooled sa
 
 ## Edit and preview the website
 
-Open [docs/index.html](docs/index.html) from a local checkout in your browser. Edit that file for page content and [site.css](docs/assets/site.css) for styling. The HTML edition includes the full text, numbered tables, references, and appendices A–J. Figures link to full-resolution images in `docs/assets/figures/`.
+Open [docs/index.html](docs/index.html) from a local checkout in your browser. Edit that file for page content and [site.css](docs/assets/site.css) for styling. The HTML edition condenses the paper and appendices. All 28 figures are available in a sequential gallery. The full tables and bibliography are in the paper PDF.
 
 When revising a reported result, update the displayed value in the HTML and the corresponding value in the [country CSV](docs/data/countries.csv). Keep the citation in the page consistent with the [BibTeX download](docs/citation.bib).
 
